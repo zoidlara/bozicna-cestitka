@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Božićna čestitka – prijedlozi</title>
+<meta name="robots" content="noindex"><meta name="description" content="Prijedlozi animirane božićne čestitke Sveučilišta u Splitu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F5F2EA,#0A1F4D);--ink:light-dark(#0A2B6B,#F5F2EA);--mute:light-dark(#6E788C,#9FB3D6);--acc:#FA4616;--card:light-dark(#FFFFFF,#0F2C66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
+header,main{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding-top:48px;padding-bottom:8px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:500;margin:0}
+header p{color:var(--mute);margin:12px 0 0;max-width:62ch}
+h2{font-size:30px;line-height:1.1;font-weight:500;margin:64px 0 6px}
+.lead{color:var(--mute);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:28px}
+figure{margin:0;background:var(--card);border-radius:14px;overflow:hidden}
+video,img{display:block;width:100%;height:auto;background:#0A1F4D}
+.tall video{width:auto;max-width:100%;height:520px;margin:0 auto;object-fit:contain;background:#E8ECF4}
+figcaption{display:flex;gap:12px;align-items:baseline;padding:14px 16px 16px}
+.n{color:var(--acc);font-weight:600;font-size:28px;line-height:1}
+.t{font-weight:500;font-size:18px}
+.m{color:var(--mute);font-size:14px;margin-left:auto;white-space:nowrap}
+.feat{grid-column:1/-1}
+footer{max-width:1240px;margin:64px auto 48px;padding:0 20px;color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>Božićna čestitka Sveučilišta u Splitu</h1>
+<p>Pet prijedloga animacije. Odaberite jedan, a ako se odlučite za kićenje bora, odaberite i boju.</p>
+</header>
+<main>
+<h2>Animacije</h2>
+<p class="lead">Sve se vrte u petlji. Klikom na video dobivate kontrole i cijeli zaslon.</p>
+<div class="grid" id="vids"></div>
+<h2>Boje za „Kićenje bora“</h2>
+<p class="lead">Ista scena u pet boja iz knjige standarda.</p>
+<div class="grid" id="cols"></div>
+</main>
+<footer>Ako animacija ne radi, statične verzije svake čestitke su u PDF-u: <a href="bozicna-cestitka-prijedlozi.pdf" download style="color:inherit">preuzmi PDF</a>.</footer>
+<script>
+{
+const V=[
+ ['1-svjetlosna-spirala-nocna-scena','Svjetlosna spirala, noćna scena','11 s'],
+ ['2-svjetlosna-spirala-snijeg-i-stabla','Svjetlosna spirala, snijeg i stabla','11 s'],
+ ['3-vrpca','Vrpca','8,5 s'],
+ ['4-ruke-kite-bor-okomito','Ruke kite bor','29,5 s · okomito'],
+ ['5-kicenje-bora-split','Kićenje bora na trgu','12 s']];
+document.getElementById('vids').innerHTML=V.map(([f,t,m],i)=>`<figure class="${f.includes('okomito')?'tall':''}"><video src="video/${f}.mp4" muted autoplay loop playsinline preload="metadata"></video><figcaption><span class="n">${i+1}</span><span class="t">${t}</span><span class="m">${m}</span></figcaption></figure>`).join('');
+const C=[['01-plavi-trg','Plava'],['02-krem-dan','Krem'],['03-zvjezdana-noc','Noćna'],['04-narancasta','Narančasta'],['05-svijetloplava','Svijetloplava']];
+document.getElementById('cols').innerHTML=C.map(([f,t])=>`<figure><img src="boje/${f}.jpg" alt="Kićenje bora, ${t.toLowerCase()} verzija" loading="lazy"><figcaption><span class="t">${t}</span></figcaption></figure>`).join('');
+document.querySelectorAll('video').forEach(v=>v.addEventListener('click',()=>{v.controls=true;v.muted=true}));
+}
+</script>
+</body>
+</html>
