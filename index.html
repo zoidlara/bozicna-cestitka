@@ -1,62 +1,38 @@
-<!DOCTYPE html>
-<html lang="hr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Božićna čestitka – prijedlozi</title>
-<meta name="robots" content="noindex"><meta name="description" content="Prijedlozi animirane božićne čestitke Sveučilišta u Splitu.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Božićne čestitke – Sveučilište u Splitu</title>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#F5F2EA,#0A1F4D);--ink:light-dark(#0A2B6B,#F5F2EA);--mute:light-dark(#6E788C,#9FB3D6);--acc:#FA4616;--card:light-dark(#FFFFFF,#0F2C66)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
-header,main{max-width:1240px;margin:0 auto;padding:0 20px}
-header{padding-top:48px;padding-bottom:8px}
-h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:500;margin:0}
-header p{color:var(--mute);margin:12px 0 0;max-width:62ch}
-h2{font-size:30px;line-height:1.1;font-weight:500;margin:64px 0 6px}
-.lead{color:var(--mute);margin:0 0 24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:28px}
-figure{margin:0;background:var(--card);border-radius:14px;overflow:hidden}
-video,img{display:block;width:100%;height:auto;background:#0A1F4D}
-.tall video{width:auto;max-width:100%;height:520px;margin:0 auto;object-fit:contain;background:#E8ECF4}
-figcaption{display:flex;gap:12px;align-items:baseline;padding:14px 16px 16px}
-.n{color:var(--acc);font-weight:600;font-size:28px;line-height:1}
-.t{font-weight:500;font-size:18px}
-.m{color:var(--mute);font-size:14px;margin-left:auto;white-space:nowrap}
-.feat{grid-column:1/-1}
-footer{max-width:1240px;margin:64px auto 48px;padding:0 20px;color:var(--mute);font-size:14px}
-</style>
-</head>
-<body>
-<header>
-<h1>Božićna čestitka Sveučilišta u Splitu</h1>
-<p>Pet prijedloga animacije. Odaberite jedan, a ako se odlučite za kićenje bora, odaberite i boju.</p>
-</header>
-<main>
-<h2>Animacije</h2>
-<p class="lead">Sve se vrte u petlji. Klikom na video dobivate kontrole i cijeli zaslon.</p>
-<div class="grid" id="vids"></div>
-<h2>Boje za „Kićenje bora“</h2>
-<p class="lead">Ista scena u pet boja iz knjige standarda.</p>
-<div class="grid" id="cols"></div>
-</main>
-<footer>Ako animacija ne radi, statične verzije svake čestitke su u PDF-u: <a href="bozicna-cestitka-prijedlozi.pdf" download style="color:inherit">preuzmi PDF</a>.</footer>
-<script>
-{
-const V=[
- ['1-svjetlosna-spirala-nocna-scena','Svjetlosna spirala, noćna scena','11 s'],
- ['2-svjetlosna-spirala-snijeg-i-stabla','Svjetlosna spirala, snijeg i stabla','11 s'],
- ['3-vrpca','Vrpca','8,5 s'],
- ['4-ruke-kite-bor-okomito','Ruke kite bor','29,5 s · okomito'],
- ['5-kicenje-bora-split','Kićenje bora na trgu','12 s']];
-document.getElementById('vids').innerHTML=V.map(([f,t,m],i)=>`<figure class="${f.includes('okomito')?'tall':''}"><video src="video/${f}.mp4" muted autoplay loop playsinline preload="metadata"></video><figcaption><span class="n">${i+1}</span><span class="t">${t}</span><span class="m">${m}</span></figcaption></figure>`).join('');
-const C=[['01-plavi-trg','Plava'],['02-krem-dan','Krem'],['03-zvjezdana-noc','Noćna'],['04-narancasta','Narančasta'],['05-svijetloplava','Svijetloplava']];
-document.getElementById('cols').innerHTML=C.map(([f,t])=>`<figure><img src="boje/${f}.jpg" alt="Kićenje bora, ${t.toLowerCase()} verzija" loading="lazy"><figcaption><span class="t">${t}</span></figcaption></figure>`).join('');
-document.querySelectorAll('video').forEach(v=>v.addEventListener('click',()=>{v.controls=true;v.muted=true}));
-}
-</script>
-</body>
-</html>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#F4F6FA;color:#0A2B6B}
+header{background:#0061AF;color:#fff;padding:48px 24px 40px;text-align:center}header h1{margin:0 0 10px;font-size:34px;font-weight:600}header p{margin:0 auto;max-width:640px;opacity:.9;line-height:1.5}
+.all{display:inline-block;margin-top:22px;background:#fff;color:#0061AF;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none}
+main{max-width:1180px;margin:0 auto;padding:24px}h2{margin:44px 0 4px;font-size:26px;border-bottom:3px solid #FA4616;display:inline-block;padding-bottom:4px}
+h3{margin:26px 0 2px;font-size:18px}.d{margin:0 0 14px;color:#4A6390}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}.g.w{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
+.c{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(10,43,107,.08);display:flex;flex-direction:column}
+.c img{width:100%;display:block}figcaption{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px;font-size:14px}
+.dl{background:#0061AF;color:#fff;text-align:center;padding:9px 12px;border-radius:8px;text-decoration:none;font-weight:600}.dl:hover{background:#0A2B6B}
+.how{background:#fff;border-radius:14px;padding:20px 24px;margin-top:40px;line-height:1.6}.how h2{margin-top:0}footer{text-align:center;color:#7A8CAB;font-size:13px;padding:30px}
+</style></head><body>
+<header><h1>Božićne čestitke Sveučilišta u Splitu</h1>
+<p>Animirane čestitke spremne za slanje mailom. Klikom na sliku otvara se animacija, a gumbom „Preuzmi GIF“ datoteka se sprema na računalo. Svaki GIF počinje gotovom čestitkom.</p>
+<a class="all" href="sve-cestitke-gif.zip" download>Preuzmi sve (ZIP)</a></header>
+<main><h2>Čestitka „Ruke kite bor“</h2><section><h3>S lampicama – puna animacija</h3><p class="d">Logotip se pretvara u bor, ruke ga kite. Oko 19 sekundi.</p><div class="g"><figure class="c"><a href="gif/cestitka-4-lampice-puna-HR-djelatnici.gif" target="_blank"><img src="pregled/cestitka-4-lampice-puna-HR-djelatnici.jpg" alt="Hrvatski · potpis: Rektor, djelatnici i studenti" loading="lazy"></a>
+<figcaption><span>Hrvatski · potpis: Rektor, djelatnici i studenti</span><a class="dl" href="gif/cestitka-4-lampice-puna-HR-djelatnici.gif" download>Preuzmi GIF · 4,6 MB</a></figcaption></figure><figure class="c"><a href="gif/cestitka-4-lampice-puna-HR-uprava.gif" target="_blank"><img src="pregled/cestitka-4-lampice-puna-HR-uprava.jpg" alt="Hrvatski · potpis: Rektor i uprava" loading="lazy"></a>
+<figcaption><span>Hrvatski · potpis: Rektor i uprava</span><a class="dl" href="gif/cestitka-4-lampice-puna-HR-uprava.gif" download>Preuzmi GIF · 4,6 MB</a></figcaption></figure><figure class="c"><a href="gif/cestitka-4-lampice-puna-EN.gif" target="_blank"><img src="pregled/cestitka-4-lampice-puna-EN.jpg" alt="English · Rector, staff and students" loading="lazy"></a>
+<figcaption><span>English · Rector, staff and students</span><a class="dl" href="gif/cestitka-4-lampice-puna-EN.gif" download>Preuzmi GIF · 4,6 MB</a></figcaption></figure></div></section><section><h3>S lampicama – kratka animacija</h3><p class="d">Samo kićenje bora. Oko 13 sekundi, manja datoteka.</p><div class="g"><figure class="c"><a href="gif/cestitka-4-lampice-kratka-HR-djelatnici.gif" target="_blank"><img src="pregled/cestitka-4-lampice-kratka-HR-djelatnici.jpg" alt="Hrvatski · potpis: Rektor, djelatnici i studenti" loading="lazy"></a>
+<figcaption><span>Hrvatski · potpis: Rektor, djelatnici i studenti</span><a class="dl" href="gif/cestitka-4-lampice-kratka-HR-djelatnici.gif" download>Preuzmi GIF · 3,0 MB</a></figcaption></figure><figure class="c"><a href="gif/cestitka-4-lampice-kratka-HR-uprava.gif" target="_blank"><img src="pregled/cestitka-4-lampice-kratka-HR-uprava.jpg" alt="Hrvatski · potpis: Rektor i uprava" loading="lazy"></a>
+<figcaption><span>Hrvatski · potpis: Rektor i uprava</span><a class="dl" href="gif/cestitka-4-lampice-kratka-HR-uprava.gif" download>Preuzmi GIF · 2,9 MB</a></figcaption></figure><figure class="c"><a href="gif/cestitka-4-lampice-kratka-EN.gif" target="_blank"><img src="pregled/cestitka-4-lampice-kratka-EN.jpg" alt="English · Rector, staff and students" loading="lazy"></a>
+<figcaption><span>English · Rector, staff and students</span><a class="dl" href="gif/cestitka-4-lampice-kratka-EN.gif" download>Preuzmi GIF · 3,0 MB</a></figcaption></figure></div></section><section><h3>Sa svjećicama – puna animacija</h3><p class="d">Logotip se pretvara u bor, ruke ga kite. Oko 19 sekundi.</p><div class="g"><figure class="c"><a href="gif/cestitka-4-svjecice-puna-HR-djelatnici.gif" target="_blank"><img src="pregled/cestitka-4-svjecice-puna-HR-djelatnici.jpg" alt="Hrvatski · potpis: Rektor, djelatnici i studenti" loading="lazy"></a>
+<figcaption><span>Hrvatski · potpis: Rektor, djelatnici i studenti</span><a class="dl" href="gif/cestitka-4-svjecice-puna-HR-djelatnici.gif" download>Preuzmi GIF · 4,4 MB</a></figcaption></figure><figure class="c"><a href="gif/cestitka-4-svjecice-puna-HR-uprava.gif" target="_blank"><img src="pregled/cestitka-4-svjecice-puna-HR-uprava.jpg" alt="Hrvatski · potpis: Rektor i uprava" loading="lazy"></a>
+<figcaption><span>Hrvatski · potpis: Rektor i uprava</span><a class="dl" href="gif/cestitka-4-svjecice-puna-HR-uprava.gif" download>Preuzmi GIF · 4,4 MB</a></figcaption></figure><figure class="c"><a href="gif/cestitka-4-svjecice-puna-EN.gif" target="_blank"><img src="pregled/cestitka-4-svjecice-puna-EN.jpg" alt="English · Rector, staff and students" loading="lazy"></a>
+<figcaption><span>English · Rector, staff and students</span><a class="dl" href="gif/cestitka-4-svjecice-puna-EN.gif" download>Preuzmi GIF · 4,4 MB</a></figcaption></figure></div></section><section><h3>Sa svjećicama – kratka animacija</h3><p class="d">Samo kićenje bora. Oko 13 sekundi, manja datoteka.</p><div class="g"><figure class="c"><a href="gif/cestitka-4-svjecice-kratka-HR-djelatnici.gif" target="_blank"><img src="pregled/cestitka-4-svjecice-kratka-HR-djelatnici.jpg" alt="Hrvatski · potpis: Rektor, djelatnici i studenti" loading="lazy"></a>
+<figcaption><span>Hrvatski · potpis: Rektor, djelatnici i studenti</span><a class="dl" href="gif/cestitka-4-svjecice-kratka-HR-djelatnici.gif" download>Preuzmi GIF · 2,6 MB</a></figcaption></figure><figure class="c"><a href="gif/cestitka-4-svjecice-kratka-HR-uprava.gif" target="_blank"><img src="pregled/cestitka-4-svjecice-kratka-HR-uprava.jpg" alt="Hrvatski · potpis: Rektor i uprava" loading="lazy"></a>
+<figcaption><span>Hrvatski · potpis: Rektor i uprava</span><a class="dl" href="gif/cestitka-4-svjecice-kratka-HR-uprava.gif" download>Preuzmi GIF · 2,6 MB</a></figcaption></figure><figure class="c"><a href="gif/cestitka-4-svjecice-kratka-EN.gif" target="_blank"><img src="pregled/cestitka-4-svjecice-kratka-EN.jpg" alt="English · Rector, staff and students" loading="lazy"></a>
+<figcaption><span>English · Rector, staff and students</span><a class="dl" href="gif/cestitka-4-svjecice-kratka-EN.gif" download>Preuzmi GIF · 2,6 MB</a></figcaption></figure></div></section><h2>Čestitka „Kićenje bora“</h2><section><h3>Kićenje bora u Splitu</h3><p class="d">Ljudi zajedno kite bor na trgu. Oko 14 sekundi.</p><div class="g w"><figure class="c"><a href="gif/cestitka-5-kicenje-bora-HR-djelatnici.gif" target="_blank"><img src="pregled/cestitka-5-kicenje-bora-HR-djelatnici.jpg" alt="Hrvatski · potpis: Rektor, djelatnici i studenti" loading="lazy"></a>
+<figcaption><span>Hrvatski · potpis: Rektor, djelatnici i studenti</span><a class="dl" href="gif/cestitka-5-kicenje-bora-HR-djelatnici.gif" download>Preuzmi GIF · 4,8 MB</a></figcaption></figure><figure class="c"><a href="gif/cestitka-5-kicenje-bora-HR-uprava.gif" target="_blank"><img src="pregled/cestitka-5-kicenje-bora-HR-uprava.jpg" alt="Hrvatski · potpis: Rektor i uprava" loading="lazy"></a>
+<figcaption><span>Hrvatski · potpis: Rektor i uprava</span><a class="dl" href="gif/cestitka-5-kicenje-bora-HR-uprava.gif" download>Preuzmi GIF · 5,4 MB</a></figcaption></figure><figure class="c"><a href="gif/cestitka-5-kicenje-bora-EN.gif" target="_blank"><img src="pregled/cestitka-5-kicenje-bora-EN.jpg" alt="English · Rector, staff and students" loading="lazy"></a>
+<figcaption><span>English · Rector, staff and students</span><a class="dl" href="gif/cestitka-5-kicenje-bora-EN.gif" download>Preuzmi GIF · 4,8 MB</a></figcaption></figure></div></section>
+<div class="how"><h2>Kako poslati mailom</h2><ol>
+<li>Preuzmite željeni GIF.</li>
+<li>U novom mailu ubacite ga u tijelo poruke kao sliku (Outlook: Umetanje → Slike; Gmail: ikona slike → Ugrađeno), ne kao privitak.</li>
+<li>Animacija se vrti u većini mail programa. Outlook na Windowsima prikazuje samo prvi kadar, a to je gotova čestitka.</li></ol></div>
+</main><footer>Sveučilište u Splitu · Božić 2026.</footer></body></html>
